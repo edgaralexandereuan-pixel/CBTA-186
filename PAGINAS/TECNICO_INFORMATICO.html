@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>TÉCNICO EN OFIMÁTICA</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      margin: 0;
+    }
+    header {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      padding: 17px;
+    }
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    nav ul li {
+      display: inline;
+      margin: 0 15px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    main {
+      padding: 20px;
+    }
+    section.objetivo {
+      background-color: #e6ffe6;
+      padding: 20px;
+      margin: 20px;
+      border-radius: 10px;
+    }
+    section.objetivo h2 {
+      color: #006400;
+      text-align: center;
+    }
+    section.objetivo p {
+      font-size: 18px;
+      text-align: justify;
+      margin-bottom: 15px;
+    }
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+    /* ===== NOSOTROS: MISI N Y VISI N ===== */
+    .nosotros-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    .card {
+      background: #fff;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    /* ===== GALER A ===== */
+    .galeria {
+      width: 700px;
+      height: 400px;
+      overflow: hidden;
+      position: relative;
+      margin: 30px auto;
+      border: 3px solid #2e7d32;
+      border-radius: 10px;
+    }
+    .galeria img {
+      width: 100%;
+      height: 100%;
+      position: absolute;
+      opacity: 0;
+      transition: opacity 1s;
+    }
+    .galeria img.active {
+      opacity: 1;
+    }
+    .boton {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: none;
+      color: black;       /* flechas negras */
+      border: none;
+      padding: 10px;
+      cursor: pointer;
+      font-size: 40px;
+      font-weight: bold;
+    }
+    .prev { left: 10px; }
+    .next { right: 10px; }
+    .boton:hover {
+      color: #2e7d32;     /* verde institucional al pasar el mouse */
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Centro Bachillerato Tecnol gico Agropecuario N 186</h1>
+    <nav>
+      <ul>
+        <li><a href="/CBTA186/INDEX.HTML#OFERTA">Inicio</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2 style="text-align:center; color:#100944;">Técnico en Ofimática</h2>
+
+    <!-- ===== SECCI N NOSOTROS ===== -->
+    <section id="nosotros">
+      <h2></h2>
+      <p><br>El Técnico en Ofimática es una carrera que prepara a los estudiantes en el uso de herramientas informáticas aplicadas a la administración, la gestión documental y la comunicación digital. Su objetivo es formar jóvenes capaces de manejar con eficiencia programas de oficina como procesadores de texto, hojas de cálculo, presentaciones electrónicas y bases de datos, aplicándolos en contextos escolares, empresariales y comunitarios.
+La formación busca desarrollar competencias prácticas que permitan organizar información, elaborar documentos profesionales y optimizar procesos administrativos mediante el uso de la tecnología. Además, fomenta la capa<br></br>cidad de adaptación a nuevas plataformas digitales, reconociendo que el mundo laboral actual exige un dominio constante de herramientas tecnológicas.<br></br>
+El Técnico en Ofimática también promueve valores como la responsabilidad, la ética y la eficiencia, fundamentales para desempeñarse en ambientes de trabajo colaborativos y competitivos. Los estudiantes aprenden a trabajar en equipo, a comunicarse de manera clara y a utilizar la tecnología como un medio para resolver problemas reales.<br></br>
+Asimismo, la carrera incluye nociones de diseño digital, gestión de archivos y seguridad informática, lo que brinda una preparación integral para enfrentar los retos de la era digital. En síntesis, el Técnico en Ofimática no solo capacita en el uso de programas de oficina, sino que también forma profesionales capaces de innovar, mejorar procesos y contribuir al desarrollo organizacional y comunitario.</p>
+      
+      <div class="nosotros-grid">
+        <div class="card">
+          <h3>Competencias digitales</h3>
+          <p><br>El Técnico en Ofimática desarrolla competencias digitales que permiten a los estudiantes manejar con fluidez programas de oficina y plataformas tecnológicas. Aprenden a crear documentos formales, hojas de cálculo con fórmulas y gráficos, presentaciones dinámicas y bases de datos organizadas.</br><br> Estas habilidades son esenciales para cualquier entorno laboral, ya que facilitan la comunicación y la gestión de información.</br>
+Además, se fomenta el uso responsable de la tecnología, promoviendo la seguridad en el manejo de datos y la protección de la información personal.<br> Los estudiantes adquieren la capacidad de adaptarse a nuevas versiones de software y a herramientas emergentes, asegurando que su formación se mantenga vigente en un mundo digital en constante evolución.</br></p>
+        </div>
+        <div class="card">
+          <h3>Aplicación laboral</h3>
+           <p><br>La carrera de Técnico en Ofimática prepara a los jóvenes para desempeñarse en áreas administrativas, educativas y empresariales. Sus conocimientos les permiten apoyar en la gestión de oficinas, en la elaboración de reportes y en la organización de información digital.</br> Gracias a su formación, pueden integrarse en instituciones públicas, privadas o incluso emprender proyectos propios relacionados con servicios de ofimática.<br>
+El perfil laboral incluye la capacidad de trabajar en equipo, atender necesidades administrativas y proponer soluciones tecnológicas que optimicen procesos.<br> De esta manera, los egresados se convierten en un recurso valioso para cualquier organización que requiera eficiencia y profesionalismo en el manejo de información.<br></p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===== GALER A ===== -->
+    <div class="galeria">
+      <img src="/CBTA186/IMAGEN/TECNICO7.jpeg" class="active" alt="Estudiantes en aula">
+      <img src="/CBTA186/IMAGEN/TECNICO.jpeg" alt="Pr cticas agropecuarias">
+      <img src="/CBTA186/IMAGEN/TECNICO1.jpeg" alt="Actividades culturales">
+      <img src="/CBTA186/IMAGEN/TECNICO2.jpeg" alt="Deportes escolares">
+      <img src="/CBTA186/IMAGEN/TECNICO3.jpeg" alt="Imagen 4">
+      <img src="/CBTA186/IMAGEN/TECNICO4.jpeg" alt="Imagen 5">
+      <img src="/CBTA186/IMAGEN/TECNICO5.jpeg" alt="Imagen 6">
+      <img src="/CBTA186/IMAGEN/TECNICO6.jpeg" alt="Imagen 7">
+	  <img src="/CBTA186/IMAGEN/TECNICO7.jpeg" alt="Imagen 8">
+
+      <!-- Botones -->
+      <button class="boton prev">&#10094;</button>
+      <button class="boton next">&#10095;</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 CBTA N-186. Todos los derechos reservados. | Diseñado para proyecto escolar Edgar Euan</p>
+  </footer>
+
+  <script>
+    let index = 0;
+    const images = document.querySelectorAll(".galeria img");
+    const prevBtn = document.querySelector(".prev");
+    const nextBtn = document.querySelector(".next");
+
+    function showImage(n) {
+      images[index].classList.remove("active");
+      index = (n + images.length) % images.length;
+      images[index].classList.add("active");
+    }
+
+    prevBtn.addEventListener("click", () => showImage(index - 1));
+    nextBtn.addEventListener("click", () => showImage(index + 1));
+
+    setInterval(() => showImage(index + 1), 4000);
+  </script>
+</body>
+</html>

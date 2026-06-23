@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Bachillerato General</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      margin: 0;
+    }
+    header {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      padding: 17px;
+    }
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    nav ul li {
+      display: inline;
+      margin: 0 15px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    main {
+      padding: 20px;
+    }
+    section.objetivo {
+      background-color: #e6ffe6;
+      padding: 20px;
+      margin: 20px;
+      border-radius: 10px;
+    }
+    section.objetivo h2 {
+      color: #006400;
+      text-align: center;
+    }
+    section.objetivo p {
+      font-size: 18px;
+      text-align: justify;
+      margin-bottom: 15px;
+    }
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+    /* ===== NOSOTROS: MISIÓN Y VISIÓN ===== */
+    .nosotros-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    .card {
+      background: #fff;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    /* ===== GALERÍA ===== */
+    .galeria {
+      width: 700px;
+      height: 400px;
+      overflow: hidden;
+      position: relative;
+      margin: 30px auto;
+      border: 3px solid #2e7d32;
+      border-radius: 10px;
+    }
+    .galeria img {
+      width: 100%;
+      height: 100%;
+      position: absolute;
+      opacity: 0;
+      transition: opacity 1s;
+    }
+    .galeria img.active {
+      opacity: 1;
+    }
+    .boton {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: none;
+      color: black;       /* flechas negras */
+      border: none;
+      padding: 10px;
+      cursor: pointer;
+      font-size: 40px;
+      font-weight: bold;
+    }
+    .prev { left: 10px; }
+    .next { right: 10px; }
+    .boton:hover {
+      color: #2e7d32;     /* verde institucional al pasar el mouse */
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Centro Bachillerato Tecnológico Agropecuario N°186</h1>
+    <nav>
+      <ul>
+        <li><a href="/CBTA186/INDEX.HTML#OFERTA">Inicio</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2 style="text-align:center; color:#100944;">Bachillerato General</h2>
+
+    <!-- ===== SECCIÓN NOSOTROS ===== -->
+    <section id="nosotros">
+      
+      <p><BR>El Bachillerato General es una modalidad educativa que busca ofrecer a los estudiantes una formación integral, equilibrando el desarrollo académico con la preparación personal y social.<BR><BR> Su propósito central es brindar una base sólida en las ciencias, las humanidades y las matemáticas, de manera que los jóvenes puedan continuar sus estudios superiores o incorporarse al mundo laboral con competencias clave.<BR>
+	  <BR> Además, fomenta valores como la responsabilidad, el respeto y la participación ciudadana, que son esenciales para la vida en comunidad.<BR><BR>
+En este nivel se impulsa el pensamiento crítico y la capacidad de análisis, preparando a los estudiantes para enfrentar los retos de un mundo en constante cambio.<BR></BR> El Bachillerato General también promueve la innovación tecnológica y el uso de herramientas digitales, reconociendo que la sociedad actual demanda habilidades en comunicación, investigación y resolución de problemas.<BR></BR>
+La formación se complementa con actividades culturales, deportivas y sociales que fortalecen la identidad y la integración de los jóvenes en su entorno. De esta manera, el Bachillerato General no solo transmite conocimientos, sino que también forma ciudadanos conscientes, capaces de aportar soluciones a los desafíos locales y globales.<BR></BR>
+En síntesis, es un espacio educativo que busca equilibrar la preparación académica con la formación humana, asegurando que los egresados tengan las competencias necesarias para continuar aprendiendo, trabajar en equipo y contribuir al desarrollo sustentable de su comunidad y del país.</p>
+      
+      <div class="nosotros-grid">
+        <div class="card">
+          <h3>Académico</h3>
+          <p><BR>El Bachillerato General ofrece un plan de estudios que integra asignaturas de ciencias naturales, matemáticas, humanidades y comunicación. Esta diversidad permite que los estudiantes desarrollen una visión amplia del conocimiento y comprendan cómo se relacionan las distintas áreas. La formación académica está diseñada para preparar a los jóvenes en competencias básicas que les permitan ingresar a la universidad con seguridad y confianza.<BR></BR>
+Además, se fomenta la investigación y el uso de metodologías modernas de aprendizaje, como proyectos interdisciplinarios y trabajo colaborativo. Los docentes guían a los estudiantes en el desarrollo de habilidades de lectura crítica, escritura académica y resolución de problemas matemáticos. Con ello, se busca que los egresados tengan una preparación sólida que les abra puertas en cualquier carrera profesional que decidan seguir.<BR</BR>></p>
+        </div>
+        <div class="card">
+          <h3>Valores y ciudadanía</h3>
+          <p><BR>El Bachillerato General no se limita a transmitir conocimientos, sino que también promueve la formación en valores humanos y sociales. Se busca que los estudiantes comprendan la importancia de la responsabilidad, la solidaridad y el respeto hacia los demás. A través de actividades escolares y comunitarias, los jóvenes aprenden a participar activamente en su entorno, desarrollando un sentido de pertenencia y compromiso con la sociedad.<BR></BR>
+La educación ciudadana fomenta la participación democrática, el respeto por la diversidad cultural y la conciencia ambiental. De esta manera, los egresados no solo son competentes en lo académico, sino también ciudadanos críticos y responsables, capaces de contribuir al bienestar común y al desarrollo sustentable de su comunidad.</p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===== GALERÍA ===== -->
+    <div class="galeria">
+      <img src="/CBTA186/IMAGEN/CEBETA.jpeg" class="active" alt="Estudiantes en aula">
+      <img src="/CBTA186/IMAGEN/CEBETA1.jpeg" alt="Prácticas agropecuarias">
+      <img src="/CBTA186/IMAGEN/CEBETA2.jpeg" alt="Actividades culturales">
+      <img src="/CBTA186/IMAGEN/CEBETA3.jpeg" alt="Deportes escolares">
+      <img src="/CBTA186/IMAGEN/CEBETA4.jpeg" alt="Imagen 4">
+      <img src="/CBTA186/IMAGEN/CEBETA5.jpeg" alt="Imagen 5">
+      <img src="/CBTA186/IMAGEN/CEBETA6.jpeg" alt="Imagen 6">
+      <img src="/CBTA186/IMAGEN/CEBETA7.jpeg" alt="Imagen 7">
+
+      <!-- Botones -->
+      <button class="boton prev">&#10094;</button>
+      <button class="boton next">&#10095;</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 CBTA N-186. Todos los derechos reservados. | Diseñado para proyecto escolar Edgar Euan</p>
+  </footer>
+
+  <script>
+    let index = 0;
+    const images = document.querySelectorAll(".galeria img");
+    const prevBtn = document.querySelector(".prev");
+    const nextBtn = document.querySelector(".next");
+
+    function showImage(n) {
+      images[index].classList.remove("active");
+      index = (n + images.length) % images.length;
+      images[index].classList.add("active");
+    }
+
+    prevBtn.addEventListener("click", () => showImage(index - 1));
+    nextBtn.addEventListener("click", () => showImage(index + 1));
+
+    setInterval(() => showImage(index + 1), 4000);
+  </script>
+</body>
+</html>
+

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>TÉCNICO EN OFIMÁTICA</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      margin: 0;
+    }
+    header {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      padding: 17px;
+    }
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    nav ul li {
+      display: inline;
+      margin: 0 15px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    main {
+      padding: 20px;
+    }
+    section.objetivo {
+      background-color: #e6ffe6;
+      padding: 20px;
+      margin: 20px;
+      border-radius: 10px;
+    }
+    section.objetivo h2 {
+      color: #006400;
+      text-align: center;
+    }
+    section.objetivo p {
+      font-size: 18px;
+      text-align: justify;
+      margin-bottom: 15px;
+    }
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+    /* ===== NOSOTROS: MISI N Y VISI N ===== */
+    .nosotros-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    .card {
+      background: #fff;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    /* ===== GALER A ===== */
+    .galeria {
+      width: 700px;
+      height: 400px;
+      overflow: hidden;
+      position: relative;
+      margin: 30px auto;
+      border: 3px solid #2e7d32;
+      border-radius: 10px;
+    }
+    .galeria img {
+      width: 100%;
+      height: 100%;
+      position: absolute;
+      opacity: 0;
+      transition: opacity 1s;
+    }
+    .galeria img.active {
+      opacity: 1;
+    }
+    .boton {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: none;
+      color: black;       /* flechas negras */
+      border: none;
+      padding: 10px;
+      cursor: pointer;
+      font-size: 40px;
+      font-weight: bold;
+    }
+    .prev { left: 10px; }
+    .next { right: 10px; }
+    .boton:hover {
+      color: #2e7d32;     /* verde institucional al pasar el mouse */
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Centro Bachillerato Tecnológico Agropecuario N 186</h1>
+    <nav>
+      <ul>
+        <li><a href="/CBTA186/INDEX.HTML#OFERTA">Inicio</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2 style="text-align:center; color:#100944;"> Administración de Empresas</h2>
+
+    <!-- ===== SECCI N NOSOTROS ===== -->
+    <section id="nosotros">
+      <h2></h2>
+      <p><br>La carrera de Administración de Empresas está orientada a formar profesionales capaces de planear, organizar, dirigir y controlar los recursos de una organización para alcanzar sus objetivos de manera eficiente y eficaz.<br><br> Su propósito es brindar a los estudiantes una preparación integral que combine conocimientos teóricos y prácticos en áreas como finanzas, mercadotecnia, recursos humanos, producción y gestión estratégica.<br><br>
+El administrador de empresas se convierte en un líder que impulsa el crecimiento económico y social, tomando decisiones basadas en el análisis de datos y en la comprensión del entorno empresarial.<br><br> La formación incluye el desarrollo de habilidades de comunicación, negociación y liderazgo, indispensables para coordinar equipos de trabajo y resolver conflictos dentro de la organización.<br><br>
+Además, se fomenta la innovación y el emprendimiento, motivando a los estudiantes a crear proyectos propios que generen empleo y contribuyan al desarrollo de su comunidad. La carrera también promueve valores como la ética, la responsabilidad y la transparencia, fundamentales para garantizar la confianza en los procesos administrativos.<br></br>
+El Administrador de Empresas aprende a utilizar herramientas tecnológicas modernas que facilitan la gestión de información y la toma de decisiones estratégicas. Asimismo, se le prepara para enfrentar los retos de la globalización, la competencia internacional y los cambios constantes en los mercados.<br><br>
+En síntesis, la Administración de Empresas no solo capacita en técnicas de gestión, sino que también forma líderes capaces de transformar organizaciones, impulsar la productividad y contribuir al bienestar económico y social de la región y del país.</br></p>
+      
+      <div class="nosotros-grid">
+        <div class="card">
+          <h3>Gestión empresarial</h3>
+          <p> La Administración de Empresas enseña a los estudiantes a gestionar de manera eficiente los recursos humanos, financieros y materiales de una organización. Aprenden a diseñar planes estratégicos, establecer objetivos claros y coordinar actividades que permitan alcanzar resultados positivos.<br><BR>
+La formación incluye el análisis de procesos internos, la identificación de áreas de mejora y la implementación de soluciones innovadoras que optimicen la productividad.<br><br> Con estas competencias, los egresados pueden desempeñarse en empresas públicas y privadas, aportando al crecimiento y sostenibilidad de las mismas.</br></p>
+        </div>
+        <div class="card">
+          <h3> Emprendimiento e innovación</h3>
+          <p><br>La carrera fomenta el espíritu emprendedor, motivando a los estudiantes a desarrollar proyectos propios que generen valor económico y social. Aprenden a identificar oportunidades de negocio, elaborar planes de inversión y aplicar estrategias de mercadotecnia para posicionar productos y servicios en el mercado.<br></br>
+Asimismo, se impulsa la innovación como un elemento clave para la competitividad empresarial, promoviendo el uso de tecnologías digitales y modelos de negocio sustentables. De esta manera, los egresados no solo se integran en empresas existentes, sino que también tienen la capacidad de crear nuevas organizaciones que impulsen el desarrollo regional.</br></p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===== GALER A ===== -->
+    <div class="galeria">
+      <img src="/CBTA186/IMAGEN/ADMINISTRACION_EMPRESAS.jpeg" class="active" alt="Estudiantes en aula">
+      <img src="/CBTA186/IMAGEN/ADMINISTRACION_EMPRESAS1.jpeg" alt="Pr cticas agropecuarias">
+      <img src="/CBTA186/IMAGEN/ADMINISTRACION_EMPRESAS2.jpeg" alt="Actividades culturales">
+      <img src="/CBTA186/IMAGEN/ADMINISTRACION_EMPRESAS3.jpeg" alt="Deportes escolares">
+
+
+      <!-- Botones -->
+      <button class="boton prev">&#10094;</button>
+      <button class="boton next">&#10095;</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 CBTA N-186. Todos los derechos reservados. | Diseñado para proyecto escolar Edgar Alexander</p>
+  </footer>
+
+  <script>
+    let index = 0;
+    const images = document.querySelectorAll(".galeria img");
+    const prevBtn = document.querySelector(".prev");
+    const nextBtn = document.querySelector(".next");
+
+    function showImage(n) {
+      images[index].classList.remove("active");
+      index = (n + images.length) % images.length;
+      images[index].classList.add("active");
+    }
+
+    prevBtn.addEventListener("click", () => showImage(index - 1));
+    nextBtn.addEventListener("click", () => showImage(index + 1));
+
+    setInterval(() => showImage(index + 1), 4000);
+  </script>
+</body>
+</html>

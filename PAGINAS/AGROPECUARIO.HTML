@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>TÉCNICO EN OFIMÁTICA</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      margin: 0;
+    }
+    header {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      padding: 17px;
+    }
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    nav ul li {
+      display: inline;
+      margin: 0 15px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    main {
+      padding: 20px;
+    }
+    section.objetivo {
+      background-color: #e6ffe6;
+      padding: 20px;
+      margin: 20px;
+      border-radius: 10px;
+    }
+    section.objetivo h2 {
+      color: #006400;
+      text-align: center;
+    }
+    section.objetivo p {
+      font-size: 18px;
+      text-align: justify;
+      margin-bottom: 15px;
+    }
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+    /* ===== NOSOTROS: MISI N Y VISI N ===== */
+    .nosotros-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    .card {
+      background: #fff;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    /* ===== GALER A ===== */
+    .galeria {
+      width: 700px;
+      height: 400px;
+      overflow: hidden;
+      position: relative;
+      margin: 30px auto;
+      border: 3px solid #2e7d32;
+      border-radius: 10px;
+    }
+    .galeria img {
+      width: 100%;
+      height: 100%;
+      position: absolute;
+      opacity: 0;
+      transition: opacity 1s;
+    }
+    .galeria img.active {
+      opacity: 1;
+    }
+    .boton {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: none;
+      color: black;       /* flechas negras */
+      border: none;
+      padding: 10px;
+      cursor: pointer;
+      font-size: 40px;
+      font-weight: bold;
+    }
+    .prev { left: 10px; }
+    .next { right: 10px; }
+    .boton:hover {
+      color: #2e7d32;     /* verde institucional al pasar el mouse */
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Centro Bachillerato Tecnológico Agropecuario N 186</h1>
+    <nav>
+      <ul>
+        <li><a href="/CBTA186/INDEX.HTML#OFERTA">Inicio</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2 style="text-align:center; color:#100944;">AGROPECUARIO</h2>
+
+    <!-- ===== SECCI N NOSOTROS ===== -->
+    <section id="nosotros">
+      <h2></h2>
+      <p><BR>El Agropecuario es una carrera que forma jóvenes preparados para enfrentar los retos del campo y la producción sustentable. Su propósito es brindar conocimientos teóricos y prácticos en áreas como agricultura, ganadería, manejo de recursos naturales y tecnologías aplicadas al sector agropecuario.<BR> Los estudiantes aprenden a utilizar técnicas modernas de cultivo, sistemas de riego, control de plagas y nutrición animal, siempre con un enfoque de respeto al medio ambiente y aprovechamiento responsable de los recursos.<BR></BR>
+La formación busca que los egresados sean capaces de mejorar la productividad del campo, aplicando métodos innovadores que aumenten la calidad de los productos y reduzcan el impacto ambiental.<BR> </BR>Además, se fomenta el emprendimiento, motivando a los jóvenes a crear proyectos propios que impulsen el desarrollo económico de sus comunidades.<BR></BR>
+El Técnico Agropecuario también promueve valores como la responsabilidad, el trabajo en equipo y el compromiso social, fundamentales para integrarse en proyectos comunitarios y empresariales.<BR</BR>>Los estudiantes adquieren habilidades para planear, organizar y ejecutar actividades productivas, así como para asesorar a productores locales en la mejora de sus prácticas.<BR></BR>
+Asimismo, la carrera incluye nociones de administración, comercialización y uso de tecnologías digitales, lo que permite a los egresados adaptarse a las exigencias del mercado actual.<BR></BR> En síntesis, el Técnico Agropecuario no solo capacita en técnicas de producción, sino que también forma líderes capaces de transformar el campo, impulsar la seguridad alimentaria y contribuir al desarrollo sustentable de la región y del país.</p>
+      
+      <div class="nosotros-grid">
+        <div class="card">
+          <h3>Producción agrícola</h3>
+          <p><BR> Agropecuario desarrolla competencias en la producción agrícola, enseñando a los estudiantes técnicas de cultivo, preparación de suelos y uso eficiente del agua. Aprenden a manejar semillas mejoradas, fertilizantes orgánicos y sistemas de riego tecnificado que aumentan la productividad y reducen costos.<BR><BR>
+Además, se fomenta el uso de prácticas sustentables como la rotación de cultivos y el control biológico de plagas, que protegen el medio ambiente y garantizan alimentos más saludables.<BR> Con estas habilidades, los egresados pueden apoyar a productores locales, asesorar en proyectos agrícolas y contribuir a la seguridad alimentaria de sus comunidades.</p>
+        </div>
+        <div class="card">
+          <h3>Producción pecuaria</h3>
+          <p><BR>La carrera también prepara a los estudiantes en el manejo de la producción pecuaria, incluyendo la cría y cuidado de animales de granja. Se enseñan técnicas de alimentación balanceada, reproducción controlada y prevención de enfermedades, asegurando la salud y el rendimiento de los animales.<BR><BR>
+Los jóvenes aprenden a aplicar buenas prácticas de manejo, respetando el bienestar animal y garantizando productos de calidad como carne, leche y derivados. Estas competencias les permiten integrarse en proyectos ganaderos, asesorar a pequeños productores y participar en el desarrollo de cadenas productivas más eficientes y responsables.<BR><BR/></p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===== GALER A ===== -->
+    <div class="galeria">
+      <img src="/CBTA186/IMAGEN/AGROPECUARIO.jpeg" class="active" alt="Estudiantes en aula">
+      <img src="/CBTA186/IMAGEN/AGROPECUARIO1.jpeg" alt="Pr cticas agropecuarias">
+      <img src="/CBTA186/IMAGEN/AGROPECUARIO2.jpeg" alt="Actividades culturales">
+      <img src="/CBTA186/IMAGEN/AGROPECUARIO3.jpeg" alt="Deportes escolares">
+      <img src="/CBTA186/IMAGEN/AGROPECUARIO4.jpeg" alt="Imagen 4">
+      <img src="/CBTA186/IMAGEN/AGROPECUARIO5.jpeg" alt="Imagen 5">
+      <img src="/CBTA186/IMAGEN/AGROPECUARIO6.jpeg" alt="Imagen 6">
+      <img src="/CBTA186/IMAGEN/AGROPECUARIO7.jpeg" alt="Imagen 7">
+	  <img src="/CBTA186/IMAGEN/AGROPECUARIO8.jpeg" alt="Imagen 8">
+
+      <!-- Botones -->
+      <button class="boton prev">&#10094;</button>
+      <button class="boton next">&#10095;</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 CBTA N-186. Todos los derechos reservados. | Diseñado para proyecto escolar Edgar Euan</p>
+  </footer>
+
+  <script>
+    let index = 0;
+    const images = document.querySelectorAll(".galeria img");
+    const prevBtn = document.querySelector(".prev");
+    const nextBtn = document.querySelector(".next");
+
+    function showImage(n) {
+      images[index].classList.remove("active");
+      index = (n + images.length) % images.length;
+      images[index].classList.add("active");
+    }
+
+    prevBtn.addEventListener("click", () => showImage(index - 1));
+    nextBtn.addEventListener("click", () => showImage(index + 1));
+
+    setInterval(() => showImage(index + 1), 4000);
+  </script>
+</body>
+</html>
+

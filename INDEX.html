@@ -1,0 +1,339 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<title>Documento sin t&iacute;tulo</title>
+</head>
+
+<body>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Requisito técnico: HTML5 y meta para responsive -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CENTRO BACHILLERATO TECNOLOGICO AGROPECUARIO NO 186 - Inicio</title>
+    <style>
+        /* ===== CSS COMENTADO PARA FÁCIL EDICIÓN ===== */
+        
+        /* Colores institucionales: azules y grises transmiten confianza y educación */
+        :root {
+            --color-primario: #5c9bbb; /* Azul principal */
+            --color-secundario: #f59e0b; /* Dorado para acentos */
+            --color-fondo: #f8fafc;
+            --color-texto: #1e293b;
+            --color-blanco: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--color-fondo);
+            color: var(--color-texto);
+            line-height: 1.6;
+        }
+
+        /* ===== MENÚ DE NAVEGACIÓN FUNCIONAL ===== */
+        header {
+            background: var(--color-primario);
+            color: var(--color-blanco);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+        }
+
+        .menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .menu a {
+            color: var(--color-blanco);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .menu a:hover {
+            color: var(--color-secundario);
+        }
+
+        /* ===== SECCIÓN HERO / BIENVENIDA ===== */
+        .hero {
+            background: linear-gradient(rgba(30, 64, 175, 0.8), rgba(30, 64, 175, 0.9)), 
+                        url('images/hero.jpg') center/cover; /* CAMBIA ESTA IMAGEN */
+            color: var(--color-blanco);
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* ===== CONTENEDOR GENERAL ===== */
+        .container {
+            max-width: 1200px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+        }
+
+        section {
+            margin-bottom: 5rem;
+        }
+
+        h2 {
+            color: var(--color-primario);
+            font-size: 2.2rem;
+            margin-bottom: 1.5rem;
+            border-left: 5px solid var(--color-secundario);
+            padding-left: 1rem;
+        }
+
+        /* ===== NOSOTROS: MISIÓN Y VISIÓN ===== */
+        .nosotros-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .card {
+            background: var(--color-blanco);
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* ===== OFERTA EDUCATIVA ===== */
+        .niveles {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .nivel {
+            background: var(--color-primario);
+            color: var(--color-blanco);
+            padding: 1rem 1.5rem;
+            border-radius: 50px;
+            font-weight: 500;
+        }
+
+        /* ===== GALERÍA ===== */
+        .galeria-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .galeria-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .galeria-item img:hover {
+            transform: scale(1.05);
+        }
+
+        .precio {
+            color: var(--color-secundario);
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        /* ===== FORMULARIO DE CONTACTO ===== */
+        .contacto-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+        }
+
+        form {
+            background: var(--color-blanco);
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+
+        form input, form textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 1rem;
+            border: 1px solid #cbd5e1;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+
+        form button {
+            background: var(--color-primario);
+            color: var(--color-blanco);
+            border: none;
+            padding: 12px 30px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+
+        form button:hover {
+            background: #1d3666;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: var(--color-texto);
+            color: var(--color-blanco);
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        /* ===== DISEÑO RESPONSIVO ===== */
+        @media (max-width: 768px) {
+            .menu {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .contacto-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== HEADER Y NAVEGACIÓN ===== -->
+    <header>
+        <nav>
+            <div class="logo"><li><a href="/CBTA186/PAGINAS/SILINDER.HTML">BIENVENIDOS</a></li></div>
+            <ul class="menu">
+                 <li><a href="/CBTA186/INDEX.HTML">INICIO</a></li>
+                <li><a href="/CBTA186/PAGINAS/OBJETIVO.HTML">OBJETIVO</a></li>
+                <li><a href="#OFERTA">OFERTA</a></li>
+                 <li><a href="/CBTA186/PAGINAS/GALERIA.HTML">GALERIA</a></li>
+                <li><a href="#contacto">CONTACTO</a></li><br />
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===== SECCIÓN INICIO / BIENVENIDA ===== -->
+    <section class="hero" id="inicio">
+        <h1> Centro Bachillerato Tecnologico Agropecuario N186</h1>
+		 <br><TD><B><img src="\CBTA186\IMAGEN\GRUPO2.JPG" width="100%" height="200%"/></TD><br><br><br><br/>
+ 
+        <p><br>Educación que inspira creatividad, despierta el pensamiento crítico y fomenta la imaginación, formando estudiantes capaces de transformar su entorno con conocimiento, valores y pasión por aprender.<br></p>
+
+
+    </section>
+
+    <div class="container">
+
+        <!-- ===== SECCIÓN NOSOTROS ===== -->
+        <section id="nosotros">
+            <h2></h2>
+            <p><br>Somos un bachillerato comprometido con el desarrollo académico, cultural y social de nuestros estudiantes desde [AÑO DE FUNDACIÓN].</br> 
+              <br>Nuestra institución fomenta la excelencia educativa, la innovación tecnológica y el respeto por los valores humanos, 
+              formando jóvenes responsables, críticos y preparados para enfrentar los retos del futuro.</br> 
+              <br>El CBTA N°186 impulsa el crecimiento de la región mediante programas técnicos agropecuarios, 
+              actividades culturales y proyectos comunitarios que fortalecen la identidad y el desarrollo sustentable.</br></p>
+            
+            <div class="nosotros-grid">
+                <div class="card">
+                    <h3>¿ Misión ?</h3>
+                    <p><BR>Formar jóvenes íntegros, con valores humanos y conocimientos técnicos en el área agropecuaria, capaces de contribuir al desarrollo sustentable de su comunidad y del país.<BR></BR> 
+Promovemos la excelencia académica, la innovación tecnológica y el compromiso social, preparando a nuestros estudiantes para enfrentar los retos del mundo actual con responsabilidad y liderazgo.</p>
+                </div>
+                <div class="card">
+                    <h3>¿ Visión?</h3>
+                    <p><BR>Ser una institución educativa reconocida a nivel regional y nacional por la calidad de sus programas académicos, la formación integral de sus estudiantes y el impulso al desarrollo agropecuario sustentable.<BR></BR>Aspiramos a consolidarnos como un centro de aprendizaje que fomente la cultura, la ciencia y la tecnología, generando egresados que transformen positivamente su entorno.</p>
+                </div>
+            </div><br/>
+   >
+        </section>
+
+        <!-- ===== SECCIÓN OFERTA EDUCATIVA ===== -->
+        <section id="OFERTA">
+            <h2>OFERTA</h2>
+            <p><BR>El CBTA N°186 ofrece programas de formación académica y técnica diseñados para preparar a los estudiantes en competencias profesionales y humanas que les permitan integrarse al mundo laboral o continuar con estudios superiores.<BR</BR>></p>
+            <div class="niveles">
+                
+                <div class="nivel"><a href="/CBTA186/PAGINAS/BACHILLERATO_GENERAL.html">BACHILLERATO GENERAL</a></div><br />
+                   <div class="nivel"><a href="/CBTA186/PAGINAS/TECNICO_INFORMATICO.html">TÉCNICO EN OFIMÁTICA</a></div>
+				  <div class="nivel"><a href="/CBTA186/PAGINAS/AGROPECUARIO.html">AGROPECUARIO</a></div> 
+				   <div class="nivel"><a href="/CBTA186/PAGINAS/ADMINISTRACION_EMPRESAS.html">ADMINISTRACION DE EMPRESAS</a></div>
+            </div>
+        </section>
+
+        
+        <!-- ===== SECCIÓN CONTACTO ===== -->
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <div class="contacto-grid">
+                <div>
+                    <h3>Información</h3>
+                    <p><strong> DIRECCIÓN :<a href="https://www.google.com/maps/place/Centro+de+Bachillerato+Tecnol%C3%B3gico+Agropecuario+No.+186/@21.1285289,-87.4837901,3a,75y,75.75h,90t/data=!3m7!1e1!3m5!1sfSYX0j5Vf02RZ1f6R9ipBA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DfSYX0j5Vf02RZ1f6R9ipBA%26yaw%3D75.74534!7i16384!8i8192!4m10!1m2!2m1!1sXaman-kah++77302+Kantunilk+n++Q.R.!3m6!1s0x8f4dfef475d226cb:0xc6dc351d8ce0fdbd!8m2!3d21.1285734!4d-87.4836286!10e5!16s%2Fg%2F11c1tjgqn8?entry=ttu&g_ep=EgoyMDI2MDYxMC4wIKXMDSoASAFQAw%3D%3D#" 
+     target="_blank"> </strong> <p> Carretera Ideal–Chiquilá km 33, Kantunilkín, Lázaro Cárdenas, Quintana Roo.</p></a>
+                    <p><strong> TELÉFONO:<a href="https://wa.me/529848071818" target="_blank" class="whatsapp">9848071818</a> 
+                    <p><strong> CONTACTO:<a href="https://www.facebook.com/cbta186/videos/" target="_blank"> VIA Facebook CBTA186.</a>
+                    <p><strong> HORARIO:</strong> Lunes a Viernes 7:00 AM a 2:00 PM hrs</p>
+                </div>
+                
+            </div>
+        </section>
+
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <p>© 2026 CBTA N-186. Todos los derechos reservados. | Diseñado para proyecto escolar Edgar Euan</p>
+    </footer>
+
+</body>
+</html>
+

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Slider CBTA186</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f5f5f5;
+    }
+    header {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    nav ul li {
+      display: inline;
+      margin: 0 15px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .slider {
+      width: 700px;
+      height: 400px;
+      overflow: hidden;
+      position: relative;
+      margin: 30px auto;
+      border: 3px solid #003366;
+      border-radius: 10px;
+    }
+    .slider img {
+      width: 100%;
+      height: 100%;
+      position: absolute;
+      opacity: 0;
+      transition: opacity 1s;
+    }
+    .slider img.active {
+      opacity: 1;
+    }
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Centro Bachillerato Tecnológico Agropecuario N°186</h1>
+    <nav>
+      <ul>
+        <li><a href="/CBTA186/INDEX.html">Inicio</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="slider">
+      <img src="/CBTA186/IMAGEN/ESCUELA.jpg" class="active" alt="Imagen 1">
+      <img src="/CBTA186/IMAGEN/GRUPO.jpg" alt="Imagen 2">
+      <img src="/CBTA186/IMAGEN/GRUPO3.PNG" alt="Imagen 3">
+      <img src="/CBTA186/IMAGEN/GRUPO4.jpg" alt="Imagen 4">
+      <img src="/CBTA186/IMAGEN/GRUPO5.jpg" alt="Imagen 5">
+      <img src="/CBTA186/IMAGEN/GRUPO6.jpg" alt="Imagen 6">
+      <img src="/CBTA186/IMAGEN/arad.jpg" alt="Imagen 7">
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 CBTA N-186. Todos los derechos reservados. | Diseñado para proyecto escolar Edgar EUAN</p>
+  </footer>
+
+  <script>
+    let index = 0;
+    const images = document.querySelectorAll(".slider img");
+    setInterval(() => {
+      images[index].classList.remove("active");
+      index = (index + 1) % images.length;
+      images[index].classList.add("active");
+    }, 4000); // cambia cada 8 segundos
+  </script>
+</body>
+</html>
+
